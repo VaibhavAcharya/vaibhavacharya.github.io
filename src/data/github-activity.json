@@ -1,7 +1,7 @@
 {
-  "totalContributions": 1946,
+  "totalContributions": 1935,
   "start": "2025-12-07",
-  "end": "2026-12-06",
+  "end": "2026-12-07",
   "weeks": [
     [
       {
@@ -1566,6 +1566,10 @@
     [
       {
         "date": "2026-12-06",
+        "count": 0
+      },
+      {
+        "date": "2026-12-07",
         "count": 0
       }
     ]
