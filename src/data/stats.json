@@ -1,5 +1,5 @@
 {
-  "fetched": "2026-12-30",
+  "fetched": "2026-12-31",
   "repos": {
     "VaibhavAcharya/code-gpt": {
       "stars": 352
@@ -46,20 +46,20 @@
   },
   "npm": {
     "oneprompt": {
-      "total": 1127,
-      "weekly": 27
+      "total": 1137,
+      "weekly": 34
     },
     "json-mason": {
       "total": 482,
       "weekly": 10
     },
     "polydiff": {
-      "total": 1408,
-      "weekly": 29
+      "total": 1418,
+      "weekly": 38
     },
     "stateofpixel": {
-      "total": 11178,
-      "weekly": 757
+      "total": 11618,
+      "weekly": 440
     },
     "@vaibhavacharya_/mdt": {
       "total": 597,
